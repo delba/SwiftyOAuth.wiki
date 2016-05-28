@@ -22,17 +22,6 @@ let stackexchange: Provider = .StackExchange(
 ```json
 // Client-side (Implicit) flow
 foo://callback#access_token=ACCESS-TOKEN
-
-// Server-side (Explicit) flow
-{
-    "access_token": "fb2e77d.47a0479900504cb3ab4a1f626d174d2d",
-    "user": {
-        "id": "1574083",
-        "username": "snoopdogg",
-        "full_name": "Snoop Dogg",
-        "profile_picture": "..."
-    }
-}
 ```
 
 ##### Scopes
@@ -56,9 +45,8 @@ foo://callback#access_token=ACCESS-TOKEN
 ##### Token Request Parameters
 
 <ul>
-    <li><strong>client_id</strong>: your client id</li>
-    <li><strong>client_secret</strong>: your client secret</li>
-    <li><strong>grant_type</strong>: <strong>authorization_code</strong> is currently the only supported value</li>
-    <li><strong>redirect_uri</strong>: the redirect_uri you used in the authorization request. Note: this has to be the same value as in the authorization request.</li>
-    <li><strong>code</strong>: the exact code you received during the authorization step.</li>
+  <li><b>client_id</b></li>
+  <li><b>client_secret</b></li>
+  <li><b>code</b> - from the previous step</li>
+  <li><b>redirect_uri</b> - must be the same as the provided in the first step</li>
 </ul>
