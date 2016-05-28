@@ -1,5 +1,5 @@
 - [`StackExchange.swift`](https://github.com/delba/SwiftyOAuth/blob/master/Source/Providers/StackExchange.swift)
-- http://developer.dribbble.com/v1/oauth/
+- https://api.stackexchange.com/docs/authentication
 
 ```swift
 let stackexchange: Provider = .StackExchange(
