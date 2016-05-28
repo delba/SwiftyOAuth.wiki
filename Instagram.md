@@ -2,8 +2,16 @@
 - https://www.instagram.com/developer/authentication/
 
 ```swift
+// Client-side (implicit) flow
 let instagram: Provider = .Instagram(
     clientID: "***",
+    redirectURL: "foo://callback"
+)
+
+// Server-side (explicit) flow
+let instagram: Provider = .Instagram(
+    clientID: "***",
+    clientSecret: "***"
     redirectURL: "foo://callback"
 )
 ```
