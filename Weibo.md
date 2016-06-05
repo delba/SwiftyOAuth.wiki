@@ -2,7 +2,7 @@
 - http://open.weibo.com/wiki/2/oauth2/authorize/en http://open.weibo.com/wiki/2/oauth2/access_token/en
 
 ```swift
-let instagram: Provider = .Weibo(
+let weibo: Provider = .Weibo(
     clientID: "***",
     clientSecret: "***"
     redirectURL: "foo://callback"
